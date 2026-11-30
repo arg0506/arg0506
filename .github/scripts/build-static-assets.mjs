@@ -173,10 +173,10 @@ export const PROJECTS = [
   },
   {
     slug: "nundina",
-    fig: "FIG. 02 · GROWTH TEAM",
+    fig: "FIG. 02 · GROWTH LEAD",
     name: "Nundina Finance",
     theme: "black",
-    line1: "A private-credit secondary market — driving brand,",
+    line1: "A private-credit secondary market — leading brand,",
     line2: "content, community & social for a Web3 credit product.",
     tags: ["DEFI", "GROWTH", "COMMUNITY"],
     motif: `<g transform="translate(478,128)" opacity="0.28"><rect x="-26" y="-8" width="12" height="28" fill="#E60012"/><rect x="-8" y="-20" width="12" height="40" fill="#FFFFFF"/><rect x="10" y="-32" width="12" height="52" fill="#E60012"/></g>`,
@@ -343,13 +343,13 @@ export function renderJourney() {
   const W = 1200;
   const H = 470;
   const items = [
-    ["2024 — NOW", "Founder & Founding Engineer @ Automa", "Agents · payments · Web3"],
-    ["2024 — NOW", "Growth Team @ Nundina Finance", "Community · content · brand"],
+    ["2026 — NOW", "Founder & Founding Engineer @ Automa", "Agents · payments · Web3"],
+    ["2026 — NOW", "Growth Lead @ Nundina Finance", "Community · content · brand"],
     ["JUL 2026 — NOW", "Ambassador @ Stellar Development Foundation", "Developer & student engagement"],
     ["JUL 2026 — NOW", "Ambassador @ Midnight", "Privacy-chain education & campus events"],
     ["AUG 2026 — NOW", "Lead @ AWS Student Builder Group, GCELT", "Workshops on AWS, AI & emerging tech"],
     ["CAMPUS", "Founder @ Nakshatra Coding Club", "A coding community, from scratch"],
-    ["CAMPUS", "Organizer @ College Hackathon", "Built & ran the event end to end"],
+    ["CAMPUS", "Organizer @ SLAB (College Hackathon)", "Built & ran the event end to end"],
     ["2025 — 2029", "B.Tech @ GCELT, Kolkata", "Where it all runs in parallel"],
     ["2023 — 2024", "Developer & Creator @ Freelance", "Web3, product & DeFi exploration"],
   ];

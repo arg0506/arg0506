@@ -58,7 +58,11 @@ describe("build-static-assets", () => {
 
     const journey = renderJourney();
     assertValidSvg(journey, "journey");
-    assert.ok(journey.includes("Automa") && journey.includes("Nundina Finance") && journey.includes("GCELT"));
+    assert.ok(journey.includes("2026 — NOW") && journey.includes("Growth Lead @ Nundina Finance") && journey.includes("SLAB"));
+    assert.ok(!journey.includes("2024 — NOW") && !journey.includes("Growth Team"));
+
+    const nundinaCard = renderProjectCard(PROJECTS.find((p) => p.slug === "nundina"));
+    assert.ok(nundinaCard.includes("GROWTH LEAD"));
 
     const now = renderNowCard();
     assertValidSvg(now, "now-card");

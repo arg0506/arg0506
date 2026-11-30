@@ -24,7 +24,7 @@
 
 I'm a B.Tech student at `GCELT, Kolkata` (2025 – 2029) building where `AI agents`, `Web3`, and `community` overlap. I like taking an idea from zero to a shipped product — and I care as much about the people around a product as the code inside it, with my long game focused on `AI engineering`.
 
-Currently, I'm Founder & Founding Engineer at `Automa` (programmable money and policy wallets for autonomous AI agents) and on the Growth team at `Nundina Finance`. Across ecosystems and campus communities, I serve as a `Stellar` & `Midnight` Ambassador, `AWS SBG` Lead at GCELT, and founder of `Nakshatra Coding Club`.
+Currently, I'm Founder & Founding Engineer at `Automa` (programmable money and policy wallets for autonomous AI agents) and Growth Lead at `Nundina Finance`. Across ecosystems and campus communities, I serve as a `Stellar` & `Midnight` Ambassador, `AWS SBG` Lead at GCELT, founder of `Nakshatra Coding Club`, and organizer of the college hackathon `SLAB`.
 
 My day-to-day stack runs from `Next.js`, `TypeScript`, and `Python` to `Rust`/`Soroban` and `Solidity`. Off the clock, I spend my spare hours exploring space, mathematics, and bold product design.
 
@@ -108,7 +108,7 @@ My day-to-day stack runs from `Next.js`, `TypeScript`, and `Python` to `Rust`/`S
 </p>
 
 <p align="center">
-  <img src="./assets/journey.svg" width="100%" alt="Experience timeline — Automa, Nundina Finance, Stellar Ambassador, Midnight Ambassador, AWS SBG Lead, Nakshatra Coding Club, College Hackathon, GCELT, Freelance"/>
+  <img src="./assets/journey.svg" width="100%" alt="Experience timeline — Automa (2026–now), Nundina Finance Growth Lead (2026–now), Stellar Ambassador, Midnight Ambassador, AWS SBG Lead, Nakshatra Coding Club, SLAB College Hackathon, GCELT, Freelance"/>
 </p>
 
 <br/>
