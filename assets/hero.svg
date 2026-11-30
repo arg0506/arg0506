@@ -35,9 +35,11 @@
     <polygon points="768,0 780,0 650,300 638,300" fill="#050507"/>
 
     <!-- Starburst accents on left -->
-    <g transform="translate(88,64)" class="star">
-      <polygon points="0,-24 6,-7 24,-9 10,3 17,20 0,10 -17,20 -10,3 -24,-9 -6,-7" fill="#050507"/>
-      <polygon points="0,-16 4,-5 16,-6 7,2 11,13 0,7 -11,13 -7,2 -16,-6 -4,-5" fill="#FFFFFF"/>
+    <g transform="translate(88,64)">
+      <g class="star">
+        <polygon points="0,-24 6,-7 24,-9 10,3 17,20 0,10 -17,20 -10,3 -24,-9 -6,-7" fill="#050507"/>
+        <polygon points="0,-16 4,-5 16,-6 7,2 11,13 0,7 -11,13 -7,2 -16,-6 -4,-5" fill="#FFFFFF"/>
+      </g>
     </g>
     <polygon points="565,58 573,70 587,68 576,78 582,91 569,83 557,91 562,78 552,68 565,70" fill="#050507" opacity="0.8"/>
 

@@ -74,8 +74,9 @@ function fmtSpan(start, end) {
  */
 export function computeStreaks(weeks = [], todayIso = new Date().toISOString().slice(0, 10)) {
   const days = weeks
-    .flatMap((w) => w.contributionDays || [])
+    .flatMap((w) => (w && w.contributionDays) || [])
     .filter((d) => d && d.date && (!todayIso || d.date <= todayIso))
+    .map((d) => ({ date: d.date, contributionCount: Number(d.contributionCount) || 0 }))
     .sort((a, b) => a.date.localeCompare(b.date));
 
   if (days.length === 0) {
@@ -185,9 +186,9 @@ export function renderStatBar(user, userLogin = USER) {
   const W = 760;
   const H = 54;
   const repos = user?.repositories?.nodes || [];
-  const stars = repos.reduce((sum, r) => sum + (r.stargazerCount || 0), 0);
-  const forks = repos.reduce((sum, r) => sum + (r.forkCount || 0), 0);
-  const followers = user?.followers?.totalCount || 0;
+  const stars = repos.reduce((sum, r) => sum + (Number(r?.stargazerCount) || 0), 0);
+  const forks = repos.reduce((sum, r) => sum + (Number(r?.forkCount) || 0), 0);
+  const followers = Number(user?.followers?.totalCount) || 0;
 
   const pills = [
     { icon: "★", label: "STARS", val: fmt(stars), x: 20, w: 224 },
@@ -222,9 +223,9 @@ export function renderStatBar(user, userLogin = USER) {
 export function renderContributions(user, userLogin = USER) {
   const W = 1200;
   const H = 340;
-  const rawWeeks = (user?.contributionsCollection?.contributionCalendar?.weeks || []).slice(-20);
+  const rawWeeks = (user?.contributionsCollection?.contributionCalendar?.weeks || []).filter(Boolean).slice(-20);
   const weekly = rawWeeks.length
-    ? rawWeeks.map((w) => (w.contributionDays || []).reduce((s, d) => s + (d.contributionCount || 0), 0))
+    ? rawWeeks.map((w) => (w.contributionDays || []).reduce((s, d) => s + (Number(d?.contributionCount) || 0), 0))
     : [0];
 
   const x0 = 84;
@@ -257,7 +258,7 @@ export function renderContributions(user, userLogin = USER) {
     `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">`,
     `<title>Contribution activity graph for ${esc(userLogin)}</title>`,
     `<defs><style>${SVG_BASE_STYLE}
-.draw{stroke-dasharray:2400;stroke-dashoffset:2400;animation:dw 1.8s ease-out .2s forwards}@keyframes dw{to{stroke-dashoffset:0}}
+.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:dw 1.8s ease-out .2s forwards}@keyframes dw{to{stroke-dashoffset:0}}
 .fade{animation:fd 1.2s ease .6s both}@keyframes fd{from{opacity:0}to{opacity:1}}
 .ping{animation:pg 2.2s ease-out infinite}@keyframes pg{0%{r:5;opacity:.9}100%{r:16;opacity:0}}
 </style>
@@ -284,7 +285,7 @@ export function renderContributions(user, userLogin = USER) {
   });
 
   if (area) out.push(`<path d="${area}" fill="url(#cfill)" class="fade"/>`);
-  out.push(`<path d="${line}" fill="none" stroke="${C.crimson}" stroke-width="2.6" stroke-linecap="round" class="draw"/>`);
+  out.push(`<path d="${line}" pathLength="1" fill="none" stroke="${C.crimson}" stroke-width="2.6" stroke-linecap="round" class="draw"/>`);
 
   pts.forEach(([px, py]) => {
     out.push(`<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="4.2" fill="${C.white}" stroke="${C.crimson}" stroke-width="2" class="fade"/>`);

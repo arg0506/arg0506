@@ -1,5 +1,6 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { computeStreaks, renderStatBar, renderContributions, renderStreak, buildMockUser } from "./stats-card.mjs";
 
 function makeWeeks(days) {
@@ -83,5 +84,48 @@ describe("SVG renderers", () => {
     assert.ok(bar.includes("a&amp;b&lt;c&gt;"));
     assert.ok(!contrib.includes("NaN") && !contrib.includes("Infinity"));
     assert.ok(!streak.includes("NaN"));
+  });
+
+  it("uses pathLength=1 on the animated spline path so volatile curves are not truncated", () => {
+    const user = buildMockUser();
+    const contrib = renderContributions(user, "arg0506");
+    assert.match(contrib, /<path[^>]*pathLength="1"[^>]*class="draw"/);
+    assert.ok(contrib.includes("stroke-dasharray:1;stroke-dashoffset:1"));
+  });
+
+  it("handles null entries in repositories.nodes and contributionDays without throwing or NaN", () => {
+    const userWithNulls = {
+      followers: { totalCount: 5 },
+      repositories: {
+        totalCount: 2,
+        nodes: [null, { stargazerCount: 4, forkCount: 2 }, {}],
+      },
+      contributionsCollection: {
+        contributionCalendar: {
+          weeks: [
+            null,
+            {
+              contributionDays: [
+                null,
+                { date: "2026-11-29", contributionCount: 3 },
+                { date: "2026-11-30" },
+              ],
+            },
+          ],
+        },
+      },
+    };
+    const bar = renderStatBar(userWithNulls, "arg0506");
+    const contrib = renderContributions(userWithNulls, "arg0506");
+    const streak = renderStreak(userWithNulls, "arg0506", "2026-11-30");
+    assert.ok(bar.includes(">4<") && bar.includes(">2<"));
+    assert.ok(!contrib.includes("NaN"));
+    assert.ok(!streak.includes("NaN"));
+  });
+
+  it("separates SVG transform from CSS .star animation in assets/hero.svg", () => {
+    const hero = readFileSync(new URL("../../assets/hero.svg", import.meta.url), "utf8");
+    assert.ok(!/<g[^>]*transform="translate\(88,64\)"[^>]*class="star"/.test(hero));
+    assert.match(hero, /<g transform="translate\(88,64\)">\s*<g class="star">/);
   });
 });
