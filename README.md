@@ -26,7 +26,7 @@ I'm a B.Tech student at `GCELT, Kolkata` (2025 – 2029) building where `AI agen
 
 Currently, I'm Founder & Founding Engineer at `Automa` (programmable money and policy wallets for autonomous AI agents) and on the Growth team at `Nundina Finance`. Across ecosystems and campus communities, I serve as a `Stellar` & `Midnight` Ambassador, `AWS SBG` Lead at GCELT, and founder of `Nakshatra Coding Club`.
 
-My day-to-day stack runs from `Next.js`, `TypeScript`, and `Python` to `Rust`/`Soroban` and `Solidity`. Off the clock, I co-founded the indie-pop band `The Midnight Echoes` (Bengali folk meets modern youth culture), and spend my spare hours around space, mathematics, and Bengali heritage art.
+My day-to-day stack runs from `Next.js`, `TypeScript`, and `Python` to `Rust`/`Soroban` and `Solidity`. Off the clock, I spend my spare hours exploring space, mathematics, and bold product design.
 
 <br clear="both"/>
 
@@ -94,7 +94,7 @@ My day-to-day stack runs from `Next.js`, `TypeScript`, and `Python` to `Rust`/`S
 | 11 | **[Nutri-Mind](https://github.com/arg0506/Nutri-Mind)** | AI nutrition assistant with context-aware recommendations | `AI` |
 | 12 | **Kairo** | Liquidity infrastructure for NFT markets | `MONAD` `DEFI` |
 | 13 | **Nundina Express** | Waitlist campaign — every member gets a train-ticket identity | `COMMUNITY` |
-| 14 | **KrishiMitra** | AI farming assistant for Bengali-speaking farmers | `AI` `VOICE` |
+| 14 | **KrishiMitra** | AI voice farming assistant for local farmers | `AI` `VOICE` |
 | 15 | **SurChain** | Music royalties &amp; ownership onchain | `STELLAR` |
 | 16 | **CarbonLens AI** | Trust scoring &amp; fraud detection for carbon credits | `POLYGON` `AI` |
 | 17 | **[Portfolio v1](https://github.com/arg0506/Portfolio-website)** | The earlier HTML/CSS portfolio | `WEB` |
@@ -159,13 +159,13 @@ My day-to-day stack runs from `Next.js`, `TypeScript`, and `Python` to `Rust`/`S
 </p>
 
 <p align="center">
-  <img src="./assets/offclock.svg" width="100%" alt="Off the clock — indie-pop band The Midnight Echoes, space and mathematics, Bengali heritage art"/>
+  <img src="./assets/offclock.svg" width="100%" alt="Off the clock — space and orbits, mathematics, and builder craft"/>
 </p>
 
 <br/>
 
 <p align="center">
   <a href="mailto:arpanroy0506@gmail.com">
-    <img src="./assets/footer.svg" width="100%" alt="Take Your Heart — Let's build something together · আবার দেখা হবে"/>
+    <img src="./assets/footer.svg" width="100%" alt="Take Your Heart — Let's build something together"/>
   </a>
 </p>

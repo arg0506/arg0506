@@ -23,13 +23,11 @@ const C = {
 const SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif";
 const MONO = "'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace";
 const RANSOM = "'Arial Black',Impact,'Segoe UI',sans-serif";
-const BN = "'Noto Sans Bengali','Kohinoor Bangla','Bangla MN','Nirmala UI',sans-serif";
 
 const BASE_CSS = `
 .ransom{font-family:${RANSOM};font-weight:900}
 .sans{font-family:${SANS}}
 .mono{font-family:${MONO};letter-spacing:.12em;text-transform:uppercase}
-.bn{font-family:${BN}}
 .pulse{animation:pl 3.2s ease-in-out infinite}@keyframes pl{0%,100%{opacity:.84}50%{opacity:1}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
 `;
@@ -413,49 +411,44 @@ export function renderNowCard() {
 export function renderOffclock() {
   const W = 1200;
   const H = 230;
-  const eqBars = Array.from({ length: 14 }, (_, i) => {
-    const h = 14 + ((i * 19) % 34);
-    const dur = (0.7 + (i % 4) * 0.2).toFixed(2);
-    return `<rect x="${316 + i * 10}" y="${174 - h}" width="6" height="${h}" fill="${i % 2 === 0 ? C.white : C.black}" style="animation:eq ${dur}s ease-in-out ${(i * 0.08).toFixed(2)}s infinite alternate;transform-origin:0 174px"/>`;
-  }).join("");
-
-  const extraCss = `@keyframes eq{from{transform:scaleY(.3)}to{transform:scaleY(1)}}`;
   const body = [
-    // Panel 1: The Midnight Echoes (Crimson)
+    // Panel 1: Space & Orbits (Crimson)
     `<g transform="translate(16,14)">`,
-    `  <polygon points="12,0 474,0 456,200 0,200" fill="${C.crimson}" stroke="${C.black}" stroke-width="3"/>`,
-    `  <rect x="24" y="20" width="194" height="22" fill="${C.black}"/>`,
-    `  <text x="121" y="35" class="mono" font-size="9.5" font-weight="900" fill="${C.white}" text-anchor="middle">♪ CO-FOUNDER · INDIE-POP</text>`,
-    `  <text x="24" y="84" class="ransom" font-size="30" fill="${C.white}">The Midnight Echoes</text>`,
-    `  <text x="24" y="118" class="sans" font-size="14.5" font-weight="600" fill="${C.black}">Bengali folk meets modern youth culture —</text>`,
-    `  <text x="24" y="140" class="sans" font-size="14.5" font-weight="600" fill="${C.black}">original music, live on stage.</text>`,
-    `  ${eqBars}`,
+    `  <polygon points="12,0 410,0 392,200 0,200" fill="${C.crimson}" stroke="${C.black}" stroke-width="3"/>`,
+    `  <rect x="24" y="20" width="166" height="22" fill="${C.black}"/>`,
+    `  <text x="107" y="35" class="mono" font-size="9.5" font-weight="900" fill="${C.white}" text-anchor="middle">SPACE &amp; ORBITS</text>`,
+    `  <text x="24" y="84" class="ransom" font-size="30" fill="${C.white}">The Long View</text>`,
+    `  <text x="24" y="118" class="sans" font-size="14.5" font-weight="600" fill="${C.black}">Astrophysics, rockets &amp; orbital</text>`,
+    `  <text x="24" y="140" class="sans" font-size="14.5" font-weight="600" fill="${C.black}">mechanics — always looking up.</text>`,
+    `  <ellipse cx="322" cy="152" rx="46" ry="15" transform="rotate(-18 322 152)" fill="none" stroke="${C.white}" stroke-width="2.5"/>`,
+    `  <circle cx="322" cy="152" r="7" fill="${C.black}"/>`,
+    `  <circle cx="358" cy="138" r="4" fill="${C.white}"/>`,
     `</g>`,
-    // Panel 2: Space & Math (Pitch Black)
-    `<g transform="translate(490,14)">`,
-    `  <polygon points="18,0 352,0 334,200 0,200" fill="${C.ink}" stroke="${C.grid}" stroke-width="2"/>`,
+    // Panel 2: Mathematics (Pitch Black)
+    `<g transform="translate(426,14)">`,
+    `  <polygon points="18,0 390,0 372,200 0,200" fill="${C.ink}" stroke="${C.grid}" stroke-width="2"/>`,
     `  <rect x="26" y="20" width="154" height="22" fill="${C.crimson}"/>`,
-    `  <text x="103" y="35" class="mono" font-size="9.5" font-weight="900" fill="${C.white}" text-anchor="middle">SPACE &amp; MATH</text>`,
+    `  <text x="103" y="35" class="mono" font-size="9.5" font-weight="900" fill="${C.white}" text-anchor="middle">MATHEMATICS</text>`,
     `  <text x="26" y="84" class="ransom" font-size="30" fill="${C.white}">e^(iπ) + 1 = 0</text>`,
-    `  <text x="26" y="118" class="sans" font-size="14" fill="${C.muted}">Orbits, rockets &amp; mathematics —</text>`,
-    `  <text x="26" y="140" class="sans" font-size="14" fill="${C.muted}">still the most beautiful line.</text>`,
-    `  <ellipse cx="268" cy="158" rx="42" ry="14" transform="rotate(-18 268 158)" fill="none" stroke="${C.crimson}" stroke-width="2.2"/>`,
-    `  <circle cx="268" cy="158" r="6" fill="${C.white}"/>`,
+    `  <text x="26" y="118" class="sans" font-size="14" fill="${C.muted}">Euler&apos;s identity — still the</text>`,
+    `  <text x="26" y="140" class="sans" font-size="14" fill="${C.muted}">most beautiful line ever written.</text>`,
+    `  <polygon points="310,130 334,154 310,178 286,154" fill="none" stroke="${C.crimson}" stroke-width="2.8"/>`,
+    `  <circle cx="310" cy="154" r="4.5" fill="${C.white}"/>`,
     `</g>`,
-    // Panel 3: Bengali Heritage (Stark White)
-    `<g transform="translate(842,14)">`,
-    `  <polygon points="18,0 342,0 330,200 0,200" fill="${C.white}" stroke="${C.black}" stroke-width="3"/>`,
-    `  <rect x="26" y="20" width="126" height="22" fill="${C.black}"/>`,
-    `  <text x="89" y="35" class="mono" font-size="9.5" font-weight="900" fill="${C.white}" text-anchor="middle">HERITAGE ART</text>`,
-    `  <text x="26" y="84" class="ransom" font-size="28" fill="${C.black}">Pattachitra</text>`,
-    `  <text x="26" y="118" class="sans" font-size="14.5" font-weight="600" fill="${C.darkMuted}">Alpona &amp; Kalighat geometry</text>`,
-    `  <text x="26" y="140" class="sans" font-size="14.5" font-weight="600" fill="${C.darkMuted}">woven into digital craft.</text>`,
-    `  <polygon points="274,132 296,158 274,184 252,158" fill="none" stroke="${C.crimson}" stroke-width="3"/>`,
-    `  <circle cx="274" cy="158" r="5" fill="${C.black}"/>`,
+    // Panel 3: Community & Craft (Stark White)
+    `<g transform="translate(816,14)">`,
+    `  <polygon points="18,0 368,0 356,200 0,200" fill="${C.white}" stroke="${C.black}" stroke-width="3"/>`,
+    `  <rect x="26" y="20" width="168" height="22" fill="${C.black}"/>`,
+    `  <text x="110" y="35" class="mono" font-size="9.5" font-weight="900" fill="${C.white}" text-anchor="middle">BUILDER CRAFT</text>`,
+    `  <text x="26" y="84" class="ransom" font-size="28" fill="${C.black}">People &amp; Taste</text>`,
+    `  <text x="26" y="118" class="sans" font-size="14.5" font-weight="600" fill="${C.darkMuted}">Clubs, hackathons &amp; bold design</text>`,
+    `  <text x="26" y="140" class="sans" font-size="14.5" font-weight="600" fill="${C.darkMuted}">over generic templates.</text>`,
+    `  <polygon points="300,134 316,156 300,178 284,156" fill="${C.crimson}"/>`,
+    `  <circle cx="300" cy="156" r="4" fill="${C.black}"/>`,
     `</g>`,
   ].join("\n");
 
-  return svgWrap(W, H, "Off the clock — The Midnight Echoes, space, math, heritage", extraCss, body);
+  return svgWrap(W, H, "Off the clock — space, mathematics, and builder craft", "", body);
 }
 
 /** Render Persona 5 Calling Card closing banner (1200x210). */
@@ -476,8 +469,8 @@ export function renderFooter() {
     `  ${headline.svg}`,
     `  <text x="74" y="132" class="sans" font-size="15" font-weight="600" fill="${C.muted}">Less noise. More impact. Open to AI agents, DeFi &amp; community builds.</text>`,
     `  <text x="74" y="164" class="mono" font-size="11" fill="${C.white}">KOLKATA · GMT+5:30 · @ARG0506</text>`,
-    `  <text x="1140" y="98" class="bn" font-size="32" font-weight="800" fill="${C.white}" text-anchor="end">আবার দেখা হবে</text>`,
-    `  <text x="1140" y="128" class="mono" font-size="11" font-weight="800" fill="${C.black}" text-anchor="end">SEE YOU AGAIN · PHANTOM BUILDER</text>`,
+    `  <text x="1140" y="98" class="ransom" font-size="28" fill="${C.white}" text-anchor="end">PHANTOM BUILDER</text>`,
+    `  <text x="1140" y="128" class="mono" font-size="11" font-weight="800" fill="${C.black}" text-anchor="end">SEE YOU ON THE NEXT BUILD</text>`,
     `  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="10" fill="none" stroke="${C.crimson}" stroke-width="2.5"/>`,
     `</g>`,
   ].join("\n");

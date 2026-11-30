@@ -66,10 +66,12 @@ describe("build-static-assets", () => {
 
     const off = renderOffclock();
     assertValidSvg(off, "offclock");
-    assert.ok(off.includes("The Midnight Echoes") && off.includes("Pattachitra"));
+    assert.ok(off.includes("SPACE") && off.includes("e^(iπ) + 1 = 0"));
+    assert.ok(!/Midnight Echoes|Bengali|Pattachitra|Alpona|Kalighat/i.test(off));
 
     const footer = renderFooter();
     assertValidSvg(footer, "footer");
-    assert.ok(footer.includes("Take Your Heart") && footer.includes("আবার দেখা হবে"));
+    assert.ok(footer.includes("Take Your Heart") && footer.includes("PHANTOM BUILDER"));
+    assert.ok(!/আবার|Noto Sans Bengali|\.bn/.test(footer));
   });
 });
