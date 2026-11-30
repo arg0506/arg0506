@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="64" viewBox="0 0 360 64" role="img">
+  <title>My Tech Stack</title>
+  <defs>
+    <style>
+      .ransom{font-family:'Arial Black',Impact,'Segoe UI',sans-serif;font-weight:900}
+      .mono{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace;letter-spacing:.1em;text-transform:uppercase}
+      .pulse{animation:pl 3.2s ease-in-out infinite}
+      @keyframes pl{0%,100%{opacity:.85}50%{opacity:1}}
+      @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+    </style>
+  </defs>
+
+  <!-- Crimson Comic Back-Slash -->
+  <polygon points="14,15 348,8 336,56 6,52" fill="#E60012" class="pulse"/>
+
+  <!-- White Outer Jagged Comic Ribbon -->
+  <polygon points="20,18 52,14 60,7 74,14 294,10 342,15 322,34 344,48 296,52 72,53 56,59 46,52 12,48 30,34" fill="#FFFFFF" stroke="#050507" stroke-width="3"/>
+
+  <!-- Inner Pitch-Black Ribbon -->
+  <polygon points="26,21 290,15 330,19 314,34 330,45 288,48 20,45 36,34" fill="#050507"/>
+
+  <!-- Small Top Tag: ARSENAL -->
+  <g transform="translate(40,2) rotate(-4)">
+    <rect width="66" height="15" fill="#FFFFFF" stroke="#050507" stroke-width="2"/>
+    <text x="33" y="11" class="mono" font-size="8.5" font-weight="900" fill="#050507" text-anchor="middle">ARSENAL</text>
+  </g>
+
+  <!-- Ransom-Note Tilted Lettering: MY TECH STACK -->
+  <g transform="translate(44,20)">
+    <g transform="translate(0,1) rotate(-4)"><rect width="22" height="24" fill="#FFFFFF"/><text x="11" y="19" class="ransom" font-size="18" fill="#050507" text-anchor="middle">M</text></g>
+    <g transform="translate(24,-1) rotate(3)"><rect width="20" height="24" fill="#E60012"/><text x="10" y="19" class="ransom" font-size="18" fill="#FFFFFF" text-anchor="middle">Y</text></g>
+
+    <g transform="translate(52,0) rotate(-3)"><rect width="19" height="24" fill="#FFFFFF"/><text x="9.5" y="19" class="ransom" font-size="18" fill="#050507" text-anchor="middle">T</text></g>
+    <g transform="translate(73,1) rotate(4)"><rect width="19" height="24" fill="#050507" stroke="#FFFFFF" stroke-width="1.5"/><text x="9.5" y="19" class="ransom" font-size="18" fill="#FFFFFF" text-anchor="middle">E</text></g>
+    <g transform="translate(94,-1) rotate(-3)"><rect width="20" height="24" fill="#FFFFFF"/><text x="10" y="19" class="ransom" font-size="18" fill="#050507" text-anchor="middle">C</text></g>
+    <g transform="translate(116,1) rotate(3)"><rect width="20" height="24" fill="#050507" stroke="#FFFFFF" stroke-width="1.5"/><text x="10" y="19" class="ransom" font-size="18" fill="#FFFFFF" text-anchor="middle">H</text></g>
+
+    <g transform="translate(144,0) rotate(-4)"><rect width="20" height="24" fill="#E60012"/><text x="10" y="19" class="ransom" font-size="18" fill="#FFFFFF" text-anchor="middle">S</text></g>
+    <g transform="translate(166,1) rotate(3)"><rect width="19" height="24" fill="#FFFFFF"/><text x="9.5" y="19" class="ransom" font-size="18" fill="#050507" text-anchor="middle">T</text></g>
+    <g transform="translate(187,-1) rotate(-3)"><rect width="20" height="24" fill="#050507" stroke="#FFFFFF" stroke-width="1.5"/><text x="10" y="19" class="ransom" font-size="18" fill="#FFFFFF" text-anchor="middle">A</text></g>
+    <g transform="translate(209,1) rotate(4)"><rect width="20" height="24" fill="#FFFFFF"/><text x="10" y="19" class="ransom" font-size="18" fill="#050507" text-anchor="middle">C</text></g>
+    <g transform="translate(231,-1) rotate(-3)"><rect width="21" height="24" fill="#050507" stroke="#FFFFFF" stroke-width="1.5"/><text x="10.5" y="19" class="ransom" font-size="18" fill="#FFFFFF" text-anchor="middle">K</text></g>
+  </g>
+</svg>

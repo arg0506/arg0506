@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img">
+  <title>Persona 5 Dagger</title>
+  <defs>
+    <style>
+      .tilt{animation:tl 3.8s ease-in-out infinite;transform-origin:80px 80px}
+      @keyframes tl{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-5deg)}}
+      @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+    </style>
+  </defs>
+
+  <g class="tilt">
+    <!-- Comic Impact Slash -->
+    <polygon points="18,126 134,26 144,34 32,138" fill="#E60012" opacity="0.28"/>
+
+    <!-- Tilted Inked Dagger -->
+    <g transform="translate(80,80) rotate(-42)">
+      <!-- Blade Shadow -->
+      <path d="M-8,-62 L8,-42 L6,18 L-6,18 Z" fill="#050507" transform="translate(4,4)"/>
+      <!-- Blade Body -->
+      <path d="M0,-66 L11,-42 L7,18 L-7,18 L-11,-42 Z" fill="#FFFFFF" stroke="#050507" stroke-width="3.5" stroke-linejoin="round"/>
+      <!-- Half-Inked Edge -->
+      <path d="M0,-66 L11,-42 L7,18 L0,18 Z" fill="#050507"/>
+      <line x1="0" y1="-56" x2="0" y2="12" stroke="#E60012" stroke-width="2"/>
+      <!-- Crossguard -->
+      <polygon points="-20,16 20,16 15,26 -15,26" fill="#E60012" stroke="#050507" stroke-width="3"/>
+      <!-- Wrapped Grip -->
+      <rect x="-5" y="26" width="10" height="32" rx="2" fill="#050507" stroke="#FFFFFF" stroke-width="2"/>
+      <path d="M-5,32 L5,36 M-5,40 L5,44 M-5,48 L5,52" stroke="#FFFFFF" stroke-width="2"/>
+      <!-- Pommel -->
+      <polygon points="0,66 -7,58 7,58" fill="#FFFFFF" stroke="#050507" stroke-width="2.5"/>
+    </g>
+
+    <!-- Action Lines -->
+    <line x1="22" y1="36" x2="40" y2="48" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="30" y1="24" x2="46" y2="38" stroke="#E60012" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>
