@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="68" viewBox="0 0 440 68" role="img">
+<title>FEATURED WORK</title>
+<defs><style>
+.ransom{font-family:'Arial Black',Impact,'Segoe UI',sans-serif;font-weight:900}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase}
+.bn{font-family:'Noto Sans Bengali','Kohinoor Bangla','Bangla MN','Nirmala UI',sans-serif}
+.pulse{animation:pl 3.2s ease-in-out infinite}@keyframes pl{0%,100%{opacity:.84}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style></defs>
+<polygon points="16,19 428,12 416,60 8,57" fill="#E60012" class="pulse"/>
+<polygon points="22,22 60,18 68,11 84,18 384,14 424,19 404,38 426,52 382,56 80,58 64,63 54,56 14,52 32,38" fill="#FFFFFF" stroke="#050507" stroke-width="3"/>
+<polygon points="28,25 380,19 414,23 398,38 414,49 378,52 22,49 38,38" fill="#050507"/>
+<g transform="translate(38,6) rotate(-4)">
+  <rect width="81" height="16" fill="#FFFFFF" stroke="#050507" stroke-width="2"/>
+  <text x="40.4" y="11.5" class="mono" font-size="8.5" font-weight="900" fill="#050507" text-anchor="middle">TARGETS</text>
+</g>
+<g transform="translate(82,23) rotate(-4)"><rect width="20" height="24" fill="#FFFFFF"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#050507" text-anchor="middle">F</text></g><g transform="translate(104,25) rotate(3)"><rect width="20" height="24" fill="#050507" stroke="#FFFFFF" stroke-width="1.4"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#FFFFFF" text-anchor="middle">E</text></g><g transform="translate(126,23) rotate(-3)"><rect width="20" height="24" fill="#FFFFFF"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#050507" text-anchor="middle">A</text></g><g transform="translate(148,25) rotate(4)"><rect width="20" height="24" fill="#050507" stroke="#FFFFFF" stroke-width="1.4"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#FFFFFF" text-anchor="middle">T</text></g><g transform="translate(170,23) rotate(-2)"><rect width="20" height="24" fill="#E60012"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#FFFFFF" text-anchor="middle">U</text></g><g transform="translate(192,25) rotate(3)"><rect width="20" height="24" fill="#FFFFFF"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#050507" text-anchor="middle">R</text></g><g transform="translate(214,23) rotate(-4)"><rect width="20" height="24" fill="#050507" stroke="#FFFFFF" stroke-width="1.4"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#FFFFFF" text-anchor="middle">E</text></g><g transform="translate(236,25) rotate(3)"><rect width="20" height="24" fill="#FFFFFF"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#050507" text-anchor="middle">D</text></g><g transform="translate(268,23) rotate(-3)"><rect width="23" height="24" fill="#050507" stroke="#FFFFFF" stroke-width="1.4"/><text x="11.5" y="19" class="ransom" font-size="18" fill="#FFFFFF" text-anchor="middle">W</text></g><g transform="translate(293,25) rotate(4)"><rect width="20" height="24" fill="#E60012"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#FFFFFF" text-anchor="middle">O</text></g><g transform="translate(315,23) rotate(-2)"><rect width="20" height="24" fill="#FFFFFF"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#050507" text-anchor="middle">R</text></g><g transform="translate(337,25) rotate(3)"><rect width="20" height="24" fill="#050507" stroke="#FFFFFF" stroke-width="1.4"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#FFFFFF" text-anchor="middle">K</text></g>
+</svg>

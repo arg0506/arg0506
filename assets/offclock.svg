@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img">
+<title>Off the clock — The Midnight Echoes, space, math, heritage</title>
+<defs><style>
+.ransom{font-family:'Arial Black',Impact,'Segoe UI',sans-serif;font-weight:900}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase}
+.bn{font-family:'Noto Sans Bengali','Kohinoor Bangla','Bangla MN','Nirmala UI',sans-serif}
+.pulse{animation:pl 3.2s ease-in-out infinite}@keyframes pl{0%,100%{opacity:.84}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+@keyframes eq{from{transform:scaleY(.3)}to{transform:scaleY(1)}}</style></defs>
+<g transform="translate(16,14)">
+  <polygon points="12,0 474,0 456,200 0,200" fill="#E60012" stroke="#050507" stroke-width="3"/>
+  <rect x="24" y="20" width="194" height="22" fill="#050507"/>
+  <text x="121" y="35" class="mono" font-size="9.5" font-weight="900" fill="#FFFFFF" text-anchor="middle">♪ CO-FOUNDER · INDIE-POP</text>
+  <text x="24" y="84" class="ransom" font-size="30" fill="#FFFFFF">The Midnight Echoes</text>
+  <text x="24" y="118" class="sans" font-size="14.5" font-weight="600" fill="#050507">Bengali folk meets modern youth culture —</text>
+  <text x="24" y="140" class="sans" font-size="14.5" font-weight="600" fill="#050507">original music, live on stage.</text>
+  <rect x="316" y="160" width="6" height="14" fill="#FFFFFF" style="animation:eq 0.70s ease-in-out 0.00s infinite alternate;transform-origin:0 174px"/><rect x="326" y="141" width="6" height="33" fill="#050507" style="animation:eq 0.90s ease-in-out 0.08s infinite alternate;transform-origin:0 174px"/><rect x="336" y="156" width="6" height="18" fill="#FFFFFF" style="animation:eq 1.10s ease-in-out 0.16s infinite alternate;transform-origin:0 174px"/><rect x="346" y="137" width="6" height="37" fill="#050507" style="animation:eq 1.30s ease-in-out 0.24s infinite alternate;transform-origin:0 174px"/><rect x="356" y="152" width="6" height="22" fill="#FFFFFF" style="animation:eq 0.70s ease-in-out 0.32s infinite alternate;transform-origin:0 174px"/><rect x="366" y="133" width="6" height="41" fill="#050507" style="animation:eq 0.90s ease-in-out 0.40s infinite alternate;transform-origin:0 174px"/><rect x="376" y="148" width="6" height="26" fill="#FFFFFF" style="animation:eq 1.10s ease-in-out 0.48s infinite alternate;transform-origin:0 174px"/><rect x="386" y="129" width="6" height="45" fill="#050507" style="animation:eq 1.30s ease-in-out 0.56s infinite alternate;transform-origin:0 174px"/><rect x="396" y="144" width="6" height="30" fill="#FFFFFF" style="animation:eq 0.70s ease-in-out 0.64s infinite alternate;transform-origin:0 174px"/><rect x="406" y="159" width="6" height="15" fill="#050507" style="animation:eq 0.90s ease-in-out 0.72s infinite alternate;transform-origin:0 174px"/><rect x="416" y="140" width="6" height="34" fill="#FFFFFF" style="animation:eq 1.10s ease-in-out 0.80s infinite alternate;transform-origin:0 174px"/><rect x="426" y="155" width="6" height="19" fill="#050507" style="animation:eq 1.30s ease-in-out 0.88s infinite alternate;transform-origin:0 174px"/><rect x="436" y="136" width="6" height="38" fill="#FFFFFF" style="animation:eq 0.70s ease-in-out 0.96s infinite alternate;transform-origin:0 174px"/><rect x="446" y="151" width="6" height="23" fill="#050507" style="animation:eq 0.90s ease-in-out 1.04s infinite alternate;transform-origin:0 174px"/>
+</g>
+<g transform="translate(490,14)">
+  <polygon points="18,0 352,0 334,200 0,200" fill="#0A0A0D" stroke="#242936" stroke-width="2"/>
+  <rect x="26" y="20" width="154" height="22" fill="#E60012"/>
+  <text x="103" y="35" class="mono" font-size="9.5" font-weight="900" fill="#FFFFFF" text-anchor="middle">SPACE &amp; MATH</text>
+  <text x="26" y="84" class="ransom" font-size="30" fill="#FFFFFF">e^(iπ) + 1 = 0</text>
+  <text x="26" y="118" class="sans" font-size="14" fill="#9EA7B3">Orbits, rockets &amp; mathematics —</text>
+  <text x="26" y="140" class="sans" font-size="14" fill="#9EA7B3">still the most beautiful line.</text>
+  <ellipse cx="268" cy="158" rx="42" ry="14" transform="rotate(-18 268 158)" fill="none" stroke="#E60012" stroke-width="2.2"/>
+  <circle cx="268" cy="158" r="6" fill="#FFFFFF"/>
+</g>
+<g transform="translate(842,14)">
+  <polygon points="18,0 342,0 330,200 0,200" fill="#FFFFFF" stroke="#050507" stroke-width="3"/>
+  <rect x="26" y="20" width="126" height="22" fill="#050507"/>
+  <text x="89" y="35" class="mono" font-size="9.5" font-weight="900" fill="#FFFFFF" text-anchor="middle">HERITAGE ART</text>
+  <text x="26" y="84" class="ransom" font-size="28" fill="#050507">Pattachitra</text>
+  <text x="26" y="118" class="sans" font-size="14.5" font-weight="600" fill="#444954">Alpona &amp; Kalighat geometry</text>
+  <text x="26" y="140" class="sans" font-size="14.5" font-weight="600" fill="#444954">woven into digital craft.</text>
+  <polygon points="274,132 296,158 274,184 252,158" fill="none" stroke="#E60012" stroke-width="3"/>
+  <circle cx="274" cy="158" r="5" fill="#050507"/>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="215" viewBox="0 0 1200 215" role="img">
+<title>Three Tracks: AI/ML, Web3, Full-Stack</title>
+<defs><style>
+.ransom{font-family:'Arial Black',Impact,'Segoe UI',sans-serif;font-weight:900}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase}
+.bn{font-family:'Noto Sans Bengali','Kohinoor Bangla','Bangla MN','Nirmala UI',sans-serif}
+.pulse{animation:pl 3.2s ease-in-out infinite}@keyframes pl{0%,100%{opacity:.84}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style></defs>
+<g transform="translate(16,14)">
+  <polygon points="18,0 376,0 358,186 0,186" fill="#0A0A0D" stroke="#050507" stroke-width="3"/>
+  <polygon points="18,0 144,0 138,28 12,28" fill="#E60012"/>
+  <text x="78" y="19" class="mono" font-size="10.5" font-weight="900" fill="#FFFFFF" text-anchor="middle">TRACK 01</text>
+  <circle cx="326" cy="52" r="16" fill="none" stroke="#E60012" stroke-width="2.5"/><circle cx="326" cy="52" r="5" fill="#FFFFFF"/><line x1="302" y1="52" x2="350" y2="52" stroke="#E60012" stroke-width="2"/>
+  <text x="34" y="88" class="ransom" font-size="34" fill="#FFFFFF">AI / ML</text>
+  <text x="30" y="124" class="sans" font-size="15" font-weight="600" fill="#9EA7B3">Agents, LLM apps &amp; voice AI</text>
+  <text x="30" y="146" class="sans" font-size="15" font-weight="600" fill="#9EA7B3">for people who need them most.</text>
+</g>
+<g transform="translate(412,14)">
+  <polygon points="18,0 376,0 358,186 0,186" fill="#E60012" stroke="#050507" stroke-width="3"/>
+  <polygon points="18,0 144,0 138,28 12,28" fill="#FFFFFF"/>
+  <text x="78" y="19" class="mono" font-size="10.5" font-weight="900" fill="#050507" text-anchor="middle">TRACK 02</text>
+  <polygon points="326,32 344,43 344,63 326,74 308,63 308,43" fill="none" stroke="#050507" stroke-width="3"/><circle cx="326" cy="53" r="5" fill="#FFFFFF"/>
+  <text x="34" y="88" class="ransom" font-size="34" fill="#050507">WEB3</text>
+  <text x="30" y="124" class="sans" font-size="15" font-weight="600" fill="#050507">DeFi, wallets, ZK &amp; agent</text>
+  <text x="30" y="146" class="sans" font-size="15" font-weight="600" fill="#050507">payments across six chains.</text>
+</g>
+<g transform="translate(808,14)">
+  <polygon points="18,0 376,0 358,186 0,186" fill="#FFFFFF" stroke="#050507" stroke-width="3"/>
+  <polygon points="18,0 144,0 138,28 12,28" fill="#E60012"/>
+  <text x="78" y="19" class="mono" font-size="10.5" font-weight="900" fill="#FFFFFF" text-anchor="middle">TRACK 03</text>
+  <rect x="304" y="36" width="44" height="32" rx="3" fill="none" stroke="#050507" stroke-width="3"/><line x1="304" y1="47" x2="348" y2="47" stroke="#E60012" stroke-width="3"/>
+  <text x="34" y="88" class="ransom" font-size="34" fill="#050507">FULL-STACK</text>
+  <text x="30" y="124" class="sans" font-size="15" font-weight="600" fill="#444954">Next.js to Postgres —</text>
+  <text x="30" y="146" class="sans" font-size="15" font-weight="600" fill="#444954">designed, built, deployed.</text>
+</g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="185" viewBox="0 0 560 185" role="img">
+<title>Monad Arena — Persona 5 Calling Card</title>
+<defs><style>
+.ransom{font-family:'Arial Black',Impact,'Segoe UI',sans-serif;font-weight:900}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase}
+.bn{font-family:'Noto Sans Bengali','Kohinoor Bangla','Bangla MN','Nirmala UI',sans-serif}
+.pulse{animation:pl 3.2s ease-in-out infinite}@keyframes pl{0%,100%{opacity:.84}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style></defs>
+<defs>
+  <pattern id="dots-monad-arena" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#050507" opacity="0.16"/></pattern>
+  <clipPath id="clip-monad-arena"><rect width="560" height="185" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#clip-monad-arena)">
+  <rect width="560" height="185" fill="#FFFFFF"/>
+  <rect width="560" height="185" fill="url(#dots-monad-arena)"/>
+  <polygon points="432,0 560,0 560,185 372,185" fill="#E60012" opacity="0.16"/>
+  <polygon points="492,0 560,0 560,68" fill="#050507"/>
+  <g transform="translate(478,120)" opacity="0.2"><polygon points="0,-28 18,-8 12,24 -12,24 -18,-8" fill="#E60012"/><polygon points="0,-28 18,-8 0,4 -18,-8" fill="#050507"/></g>
+  <g transform="translate(24,20)">
+    <text x="0" y="18" class="sans" font-size="22" font-weight="900" fill="#050507">Monad Arena</text>
+    <g transform="translate(165,0) rotate(-1.5)">
+      <rect width="139" height="22" fill="#050507"/>
+      <text x="69.5" y="15" class="mono" font-size="9" font-weight="800" fill="#FFFFFF" text-anchor="middle">FIG. 06 · MONAD</text>
+    </g>
+  </g>
+  <text x="542" y="34" class="sans pulse" font-size="22" font-weight="900" fill="#FFFFFF" text-anchor="end">↗</text>
+  <text x="24" y="78" class="sans" font-size="14.5" font-weight="600" fill="#444954">2D multiplayer crystal-collecting browser game</text>
+  <text x="24" y="100" class="sans" font-size="14.5" font-weight="600" fill="#444954">built for the Monad hackathon — fast rounds onchain.</text>
+  <rect x="24" y="138" width="60" height="24" fill="#050507"/><text x="54" y="154" class="mono" font-size="9.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">GAME</text><rect x="92" y="138" width="60" height="24" fill="#E60012"/><text x="122" y="154" class="mono" font-size="9.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">MONAD</text><rect x="160" y="138" width="105.6" height="24" fill="#050507"/><text x="212.8" y="154" class="mono" font-size="9.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">MULTIPLAYER</text>
+  <rect x="1" y="1" width="558" height="183" rx="10" fill="none" stroke="#050507" stroke-width="2.5"/>
+</g>
+</svg>

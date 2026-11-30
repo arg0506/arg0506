@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="68" viewBox="0 0 420 68" role="img">
+<title>OFF THE CLOCK</title>
+<defs><style>
+.ransom{font-family:'Arial Black',Impact,'Segoe UI',sans-serif;font-weight:900}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase}
+.bn{font-family:'Noto Sans Bengali','Kohinoor Bangla','Bangla MN','Nirmala UI',sans-serif}
+.pulse{animation:pl 3.2s ease-in-out infinite}@keyframes pl{0%,100%{opacity:.84}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style></defs>
+<polygon points="16,19 408,12 396,60 8,57" fill="#E60012" class="pulse"/>
+<polygon points="22,22 60,18 68,11 84,18 364,14 404,19 384,38 406,52 362,56 80,58 64,63 54,56 14,52 32,38" fill="#FFFFFF" stroke="#050507" stroke-width="3"/>
+<polygon points="28,25 360,19 394,23 378,38 394,49 358,52 22,49 38,38" fill="#050507"/>
+<g transform="translate(38,6) rotate(-4)">
+  <rect width="114" height="16" fill="#FFFFFF" stroke="#050507" stroke-width="2"/>
+  <text x="57.2" y="11.5" class="mono" font-size="8.5" font-weight="900" fill="#050507" text-anchor="middle">BEYOND CODE</text>
+</g>
+<g transform="translate(79,23) rotate(-4)"><rect width="20" height="24" fill="#FFFFFF"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#050507" text-anchor="middle">O</text></g><g transform="translate(101,25) rotate(3)"><rect width="20" height="24" fill="#050507" stroke="#FFFFFF" stroke-width="1.4"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#FFFFFF" text-anchor="middle">F</text></g><g transform="translate(123,23) rotate(-3)"><rect width="20" height="24" fill="#FFFFFF"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#050507" text-anchor="middle">F</text></g><g transform="translate(155,25) rotate(4)"><rect width="20" height="24" fill="#050507" stroke="#FFFFFF" stroke-width="1.4"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#FFFFFF" text-anchor="middle">T</text></g><g transform="translate(177,23) rotate(-2)"><rect width="20" height="24" fill="#E60012"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#FFFFFF" text-anchor="middle">H</text></g><g transform="translate(199,25) rotate(3)"><rect width="20" height="24" fill="#FFFFFF"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#050507" text-anchor="middle">E</text></g><g transform="translate(231,23) rotate(-4)"><rect width="20" height="24" fill="#050507" stroke="#FFFFFF" stroke-width="1.4"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#FFFFFF" text-anchor="middle">C</text></g><g transform="translate(253,25) rotate(3)"><rect width="20" height="24" fill="#FFFFFF"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#050507" text-anchor="middle">L</text></g><g transform="translate(275,23) rotate(-3)"><rect width="20" height="24" fill="#050507" stroke="#FFFFFF" stroke-width="1.4"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#FFFFFF" text-anchor="middle">O</text></g><g transform="translate(297,25) rotate(4)"><rect width="20" height="24" fill="#E60012"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#FFFFFF" text-anchor="middle">C</text></g><g transform="translate(319,23) rotate(-2)"><rect width="20" height="24" fill="#FFFFFF"/><text x="10.0" y="19" class="ransom" font-size="18" fill="#050507" text-anchor="middle">K</text></g>
+</svg>

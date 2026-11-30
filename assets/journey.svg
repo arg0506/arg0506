@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img">
+<title>Confidants &amp; Journey Timeline</title>
+<defs><style>
+.ransom{font-family:'Arial Black',Impact,'Segoe UI',sans-serif;font-weight:900}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase}
+.bn{font-family:'Noto Sans Bengali','Kohinoor Bangla','Bangla MN','Nirmala UI',sans-serif}
+.pulse{animation:pl 3.2s ease-in-out infinite}@keyframes pl{0%,100%{opacity:.84}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style></defs>
+<rect width="1200" height="470" rx="12" fill="#0A0A0D" stroke="#242936" stroke-width="1.5"/>
+<line x1="600" y1="20" x2="600" y2="446" stroke="#E60012" stroke-width="3" stroke-dasharray="8 6"/>
+<g transform="translate(40,26)">
+  <polygon points="8,0 534,0 526,72 0,72" fill="#12131A" stroke="#E60012" stroke-width="1.8"/>
+  <polygon points="8,0 138,0 132,22 2,22" fill="#E60012"/>
+  <text x="69" y="15" class="mono" font-size="9.5" font-weight="900" fill="#FFFFFF" text-anchor="middle">2024 — NOW</text>
+  <text x="20" y="44" class="sans" font-size="14.5" font-weight="800" fill="#FFFFFF">Founder &amp; Founding Engineer @ Automa</text>
+  <text x="20" y="63" class="sans" font-size="12.5" fill="#9EA7B3">Agents · payments · Web3</text>
+</g>
+<g transform="translate(626,26)">
+  <polygon points="8,0 534,0 526,72 0,72" fill="#12131A" stroke="#E60012" stroke-width="1.8"/>
+  <polygon points="8,0 138,0 132,22 2,22" fill="#E60012"/>
+  <text x="69" y="15" class="mono" font-size="9.5" font-weight="900" fill="#FFFFFF" text-anchor="middle">2024 — NOW</text>
+  <text x="20" y="44" class="sans" font-size="14.5" font-weight="800" fill="#FFFFFF">Growth Team @ Nundina Finance</text>
+  <text x="20" y="63" class="sans" font-size="12.5" fill="#9EA7B3">Community · content · brand</text>
+</g>
+<g transform="translate(40,112)">
+  <polygon points="8,0 534,0 526,72 0,72" fill="#12131A" stroke="#E60012" stroke-width="1.8"/>
+  <polygon points="8,0 138,0 132,22 2,22" fill="#E60012"/>
+  <text x="69" y="15" class="mono" font-size="9.5" font-weight="900" fill="#FFFFFF" text-anchor="middle">JUL 2026 — NOW</text>
+  <text x="20" y="44" class="sans" font-size="14.5" font-weight="800" fill="#FFFFFF">Ambassador @ Stellar Development Foundation</text>
+  <text x="20" y="63" class="sans" font-size="12.5" fill="#9EA7B3">Developer &amp; student engagement</text>
+</g>
+<g transform="translate(626,112)">
+  <polygon points="8,0 534,0 526,72 0,72" fill="#12131A" stroke="#E60012" stroke-width="1.8"/>
+  <polygon points="8,0 138,0 132,22 2,22" fill="#E60012"/>
+  <text x="69" y="15" class="mono" font-size="9.5" font-weight="900" fill="#FFFFFF" text-anchor="middle">JUL 2026 — NOW</text>
+  <text x="20" y="44" class="sans" font-size="14.5" font-weight="800" fill="#FFFFFF">Ambassador @ Midnight</text>
+  <text x="20" y="63" class="sans" font-size="12.5" fill="#9EA7B3">Privacy-chain education &amp; campus events</text>
+</g>
+<g transform="translate(40,198)">
+  <polygon points="8,0 534,0 526,72 0,72" fill="#12131A" stroke="#E60012" stroke-width="1.8"/>
+  <polygon points="8,0 138,0 132,22 2,22" fill="#E60012"/>
+  <text x="69" y="15" class="mono" font-size="9.5" font-weight="900" fill="#FFFFFF" text-anchor="middle">AUG 2026 — NOW</text>
+  <text x="20" y="44" class="sans" font-size="14.5" font-weight="800" fill="#FFFFFF">Lead @ AWS Student Builder Group, GCELT</text>
+  <text x="20" y="63" class="sans" font-size="12.5" fill="#9EA7B3">Workshops on AWS, AI &amp; emerging tech</text>
+</g>
+<g transform="translate(626,198)">
+  <polygon points="8,0 534,0 526,72 0,72" fill="#12131A" stroke="#242936" stroke-width="1.8"/>
+  <polygon points="8,0 138,0 132,22 2,22" fill="#FFFFFF"/>
+  <text x="69" y="15" class="mono" font-size="9.5" font-weight="900" fill="#050507" text-anchor="middle">CAMPUS</text>
+  <text x="20" y="44" class="sans" font-size="14.5" font-weight="800" fill="#FFFFFF">Founder @ Nakshatra Coding Club</text>
+  <text x="20" y="63" class="sans" font-size="12.5" fill="#9EA7B3">A coding community, from scratch</text>
+</g>
+<g transform="translate(40,284)">
+  <polygon points="8,0 534,0 526,72 0,72" fill="#12131A" stroke="#242936" stroke-width="1.8"/>
+  <polygon points="8,0 138,0 132,22 2,22" fill="#FFFFFF"/>
+  <text x="69" y="15" class="mono" font-size="9.5" font-weight="900" fill="#050507" text-anchor="middle">CAMPUS</text>
+  <text x="20" y="44" class="sans" font-size="14.5" font-weight="800" fill="#FFFFFF">Organizer @ College Hackathon</text>
+  <text x="20" y="63" class="sans" font-size="12.5" fill="#9EA7B3">Built &amp; ran the event end to end</text>
+</g>
+<g transform="translate(626,284)">
+  <polygon points="8,0 534,0 526,72 0,72" fill="#12131A" stroke="#242936" stroke-width="1.8"/>
+  <polygon points="8,0 138,0 132,22 2,22" fill="#FFFFFF"/>
+  <text x="69" y="15" class="mono" font-size="9.5" font-weight="900" fill="#050507" text-anchor="middle">2025 — 2029</text>
+  <text x="20" y="44" class="sans" font-size="14.5" font-weight="800" fill="#FFFFFF">B.Tech @ GCELT, Kolkata</text>
+  <text x="20" y="63" class="sans" font-size="12.5" fill="#9EA7B3">Where it all runs in parallel</text>
+</g>
+<g transform="translate(40,370)">
+  <polygon points="8,0 534,0 526,72 0,72" fill="#12131A" stroke="#242936" stroke-width="1.8"/>
+  <polygon points="8,0 138,0 132,22 2,22" fill="#FFFFFF"/>
+  <text x="69" y="15" class="mono" font-size="9.5" font-weight="900" fill="#050507" text-anchor="middle">2023 — 2024</text>
+  <text x="20" y="44" class="sans" font-size="14.5" font-weight="800" fill="#FFFFFF">Developer &amp; Creator @ Freelance</text>
+  <text x="20" y="63" class="sans" font-size="12.5" fill="#9EA7B3">Web3, product &amp; DeFi exploration</text>
+</g>
+</svg>

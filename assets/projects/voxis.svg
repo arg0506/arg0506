@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="185" viewBox="0 0 560 185" role="img">
+<title>Voxis — Persona 5 Calling Card</title>
+<defs><style>
+.ransom{font-family:'Arial Black',Impact,'Segoe UI',sans-serif;font-weight:900}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase}
+.bn{font-family:'Noto Sans Bengali','Kohinoor Bangla','Bangla MN','Nirmala UI',sans-serif}
+.pulse{animation:pl 3.2s ease-in-out infinite}@keyframes pl{0%,100%{opacity:.84}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style></defs>
+<defs>
+  <pattern id="dots-voxis" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#050507" opacity="0.16"/></pattern>
+  <clipPath id="clip-voxis"><rect width="560" height="185" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#clip-voxis)">
+  <rect width="560" height="185" fill="#FFFFFF"/>
+  <rect width="560" height="185" fill="url(#dots-voxis)"/>
+  <polygon points="432,0 560,0 560,185 372,185" fill="#E60012" opacity="0.16"/>
+  <polygon points="492,0 560,0 560,68" fill="#050507"/>
+  <g transform="translate(478,120)" opacity="0.18"><polygon points="0,-28 24,0 0,28 -24,0" fill="none" stroke="#E60012" stroke-width="4"/><circle cx="0" cy="0" r="7" fill="#050507"/></g>
+  <g transform="translate(24,20)">
+    <text x="0" y="18" class="sans" font-size="22" font-weight="900" fill="#050507">Voxis</text>
+    <g transform="translate(122,0) rotate(-1.5)">
+      <rect width="162" height="22" fill="#050507"/>
+      <text x="81.2" y="15" class="mono" font-size="9" font-weight="800" fill="#FFFFFF" text-anchor="middle">FIG. 03 · MIDNIGHT</text>
+    </g>
+  </g>
+  <text x="542" y="34" class="sans pulse" font-size="22" font-weight="900" fill="#FFFFFF" text-anchor="end">↗</text>
+  <text x="24" y="78" class="sans" font-size="14.5" font-weight="600" fill="#444954">Zero-knowledge voting dApp on Midnight —</text>
+  <text x="24" y="100" class="sans" font-size="14.5" font-weight="600" fill="#444954">anonymous ballots with publicly verifiable results.</text>
+  <rect x="24" y="138" width="60" height="24" fill="#050507"/><text x="54" y="154" class="mono" font-size="9.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">ZK</text><rect x="92" y="138" width="82.8" height="24" fill="#E60012"/><text x="133.4" y="154" class="mono" font-size="9.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">MIDNIGHT</text><rect x="182.8" y="138" width="98" height="24" fill="#050507"/><text x="231.8" y="154" class="mono" font-size="9.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">TYPESCRIPT</text>
+  <rect x="1" y="1" width="558" height="183" rx="10" fill="none" stroke="#050507" stroke-width="2.5"/>
+</g>
+</svg>
