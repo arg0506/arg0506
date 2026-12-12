@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img">
+<title>Contribution activity graph for arg0506</title>
+<defs><style>
+.sans{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif}
+.mono{font-family:'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace;letter-spacing:.1em;text-transform:uppercase}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+
+.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:dw 1.8s ease-out .2s forwards}@keyframes dw{to{stroke-dashoffset:0}}
+.fade{animation:fd 1.2s ease .6s both}@keyframes fd{from{opacity:0}to{opacity:1}}
+.ping{animation:pg 2.2s ease-out infinite}@keyframes pg{0%{r:5;opacity:.9}100%{r:16;opacity:0}}
+</style>
+<linearGradient id="cfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E60012" stop-opacity=".42"/><stop offset="1" stop-color="#E60012" stop-opacity=".02"/></linearGradient>
+</defs>
+<rect width="1200" height="340" rx="12" fill="#0A0A0D" stroke="#242936" stroke-width="1.5"/>
+<rect x="0" y="0" width="1200" height="4" rx="2" fill="#E60012"/>
+<text x="600" y="42" class="sans" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">arg0506's Contribution Graph · Last 20 Weeks</text>
+<line x1="84" y1="78.0" x2="1144" y2="78.0" stroke="#242936" stroke-dasharray="3 5"/>
+<text x="70" y="82.0" class="mono" font-size="10" fill="#9EA7B3" text-anchor="end">66</text>
+<line x1="84" y1="128.0" x2="1144" y2="128.0" stroke="#242936" stroke-dasharray="3 5"/>
+<text x="70" y="132.0" class="mono" font-size="10" fill="#9EA7B3" text-anchor="end">50</text>
+<line x1="84" y1="178.0" x2="1144" y2="178.0" stroke="#242936" stroke-dasharray="3 5"/>
+<text x="70" y="182.0" class="mono" font-size="10" fill="#9EA7B3" text-anchor="end">33</text>
+<line x1="84" y1="228.0" x2="1144" y2="228.0" stroke="#242936" stroke-dasharray="3 5"/>
+<text x="70" y="232.0" class="mono" font-size="10" fill="#9EA7B3" text-anchor="end">17</text>
+<line x1="84" y1="278.0" x2="1144" y2="278.0" stroke="#242936" stroke-dasharray="3 5"/>
+<text x="70" y="282.0" class="mono" font-size="10" fill="#9EA7B3" text-anchor="end">0</text>
+<line x1="84.0" y1="78" x2="84.0" y2="278" stroke="#242936" stroke-opacity=".55" stroke-dasharray="3 5"/>
+<line x1="195.6" y1="78" x2="195.6" y2="278" stroke="#242936" stroke-opacity=".55" stroke-dasharray="3 5"/>
+<line x1="307.2" y1="78" x2="307.2" y2="278" stroke="#242936" stroke-opacity=".55" stroke-dasharray="3 5"/>
+<line x1="418.7" y1="78" x2="418.7" y2="278" stroke="#242936" stroke-opacity=".55" stroke-dasharray="3 5"/>
+<line x1="530.3" y1="78" x2="530.3" y2="278" stroke="#242936" stroke-opacity=".55" stroke-dasharray="3 5"/>
+<line x1="641.9" y1="78" x2="641.9" y2="278" stroke="#242936" stroke-opacity=".55" stroke-dasharray="3 5"/>
+<line x1="753.5" y1="78" x2="753.5" y2="278" stroke="#242936" stroke-opacity=".55" stroke-dasharray="3 5"/>
+<line x1="865.1" y1="78" x2="865.1" y2="278" stroke="#242936" stroke-opacity=".55" stroke-dasharray="3 5"/>
+<line x1="976.6" y1="78" x2="976.6" y2="278" stroke="#242936" stroke-opacity=".55" stroke-dasharray="3 5"/>
+<line x1="1088.2" y1="78" x2="1088.2" y2="278" stroke="#242936" stroke-opacity=".55" stroke-dasharray="3 5"/>
+<line x1="1144.0" y1="78" x2="1144.0" y2="278" stroke="#242936" stroke-opacity=".55" stroke-dasharray="3 5"/>
+<path d="M84.0,96.2 C111.9,96.2 111.9,278.0 139.8,278.0 C167.7,278.0 167.7,278.0 195.6,278.0 C223.5,278.0 223.5,275.0 251.4,275.0 C279.3,275.0 279.3,278.0 307.2,278.0 C335.1,278.0 335.1,278.0 362.9,278.0 C390.8,278.0 390.8,278.0 418.7,278.0 C446.6,278.0 446.6,278.0 474.5,278.0 C502.4,278.0 502.4,278.0 530.3,278.0 C558.2,278.0 558.2,268.9 586.1,268.9 C614.0,268.9 614.0,278.0 641.9,278.0 C669.8,278.0 669.8,278.0 697.7,278.0 C725.6,278.0 725.6,256.8 753.5,256.8 C781.4,256.8 781.4,271.9 809.3,271.9 C837.2,271.9 837.2,278.0 865.1,278.0 C892.9,278.0 892.9,268.9 920.8,268.9 C948.7,268.9 948.7,111.3 976.6,111.3 C1004.5,111.3 1004.5,81.0 1032.4,81.0 C1060.3,81.0 1060.3,126.5 1088.2,126.5 C1116.1,126.5 1116.1,78.0 1144.0,78.0 L1144,278 L84,278Z" fill="url(#cfill)" class="fade"/>
+<path d="M84.0,96.2 C111.9,96.2 111.9,278.0 139.8,278.0 C167.7,278.0 167.7,278.0 195.6,278.0 C223.5,278.0 223.5,275.0 251.4,275.0 C279.3,275.0 279.3,278.0 307.2,278.0 C335.1,278.0 335.1,278.0 362.9,278.0 C390.8,278.0 390.8,278.0 418.7,278.0 C446.6,278.0 446.6,278.0 474.5,278.0 C502.4,278.0 502.4,278.0 530.3,278.0 C558.2,278.0 558.2,268.9 586.1,268.9 C614.0,268.9 614.0,278.0 641.9,278.0 C669.8,278.0 669.8,278.0 697.7,278.0 C725.6,278.0 725.6,256.8 753.5,256.8 C781.4,256.8 781.4,271.9 809.3,271.9 C837.2,271.9 837.2,278.0 865.1,278.0 C892.9,278.0 892.9,268.9 920.8,268.9 C948.7,268.9 948.7,111.3 976.6,111.3 C1004.5,111.3 1004.5,81.0 1032.4,81.0 C1060.3,81.0 1060.3,126.5 1088.2,126.5 C1116.1,126.5 1116.1,78.0 1144.0,78.0" pathLength="1" fill="none" stroke="#E60012" stroke-width="2.6" stroke-linecap="round" class="draw"/>
+<circle cx="84.0" cy="96.2" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<circle cx="139.8" cy="278.0" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<circle cx="195.6" cy="278.0" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<circle cx="251.4" cy="275.0" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<circle cx="307.2" cy="278.0" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<circle cx="362.9" cy="278.0" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<circle cx="418.7" cy="278.0" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<circle cx="474.5" cy="278.0" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<circle cx="530.3" cy="278.0" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<circle cx="586.1" cy="268.9" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<circle cx="641.9" cy="278.0" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<circle cx="697.7" cy="278.0" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<circle cx="753.5" cy="256.8" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<circle cx="809.3" cy="271.9" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<circle cx="865.1" cy="278.0" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<circle cx="920.8" cy="268.9" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<circle cx="976.6" cy="111.3" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<circle cx="1032.4" cy="81.0" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<circle cx="1088.2" cy="126.5" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<circle cx="1144.0" cy="78.0" r="4.2" fill="#FFFFFF" stroke="#E60012" stroke-width="2" class="fade"/>
+<g class="fade">
+<circle cx="1144.0" cy="78.0" r="5" fill="#FF1A2B"/>
+<circle cx="1144.0" cy="78.0" r="5" fill="none" stroke="#E60012" stroke-width="2" class="ping"/>
+<text x="1144.0" y="64.0" class="mono" font-size="10.5" font-weight="700" fill="#FF1A2B" text-anchor="end">PEAK · 66</text>
+</g>
+<text x="84" y="312" class="mono" font-size="10" fill="#9EA7B3">20W AGO</text>
+<text x="1144" y="312" class="mono" font-size="10" font-weight="700" fill="#E60012" text-anchor="end">NOW</text>
+</svg>
