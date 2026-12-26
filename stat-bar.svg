@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="54" viewBox="0 0 760 54" role="img">
+<title>GitHub stats bar for arg0506</title>
+<defs><style>
+.sans{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif}
+.mono{font-family:'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace;letter-spacing:.1em;text-transform:uppercase}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+
+.pop{animation:pop .5s ease both}@keyframes pop{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+</style></defs>
+<g class="pop" style="animation-delay:0.00s">
+<polygon points="26,8 244,8 238,46 20,46" fill="#0A0A0D" stroke="#242936" stroke-width="1.5"/>
+<polygon points="26,8 168,8 162,46 20,46" fill="#E60012"/>
+<text x="92" y="31" class="mono" font-size="11.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">★ STARS</text>
+<text x="204" y="32" class="sans" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+</g>
+<g class="pop" style="animation-delay:0.10s">
+<polygon points="274,8 492,8 486,46 268,46" fill="#0A0A0D" stroke="#242936" stroke-width="1.5"/>
+<polygon points="274,8 416,8 410,46 268,46" fill="#E60012"/>
+<text x="340" y="31" class="mono" font-size="11.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">⑂ FORKS</text>
+<text x="452" y="32" class="sans" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">0</text>
+</g>
+<g class="pop" style="animation-delay:0.20s">
+<polygon points="522,8 740,8 734,46 516,46" fill="#0A0A0D" stroke="#242936" stroke-width="1.5"/>
+<polygon points="522,8 664,8 658,46 516,46" fill="#E60012"/>
+<text x="588" y="31" class="mono" font-size="11.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">◈ FOLLOWERS</text>
+<text x="700" y="32" class="sans" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">9</text>
+</g>
+</svg>
